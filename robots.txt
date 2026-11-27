@@ -3,6 +3,8 @@
 # Public pages and assets are accessible to search engines and AI crawlers.
 User-agent: *
 Allow: /
+Disallow: /header.html
+Disallow: /footer.html
 
 # If the website uses WordPress, enable the following rules only if applicable:
 # Disallow: /wp-admin/
